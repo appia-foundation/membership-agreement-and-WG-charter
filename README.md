@@ -87,7 +87,7 @@ If any documents in this package conflict, they control in the following order (
 
 ## Related Policies
 
-- [JDF Code of Conduct](https://jointdevelopmentfoundation.org/policies/code-of-conduct)
+- [JDF Code of Conduct](https://jointdevelopment.org/policies/code-of-conduct/)
 - [JDF Antitrust Policy](https://jointdevelopment.org/policies/antitrust-policy/)
 - [JDF Good Standing Policy](https://jointdevelopment.org/policies/good-standing-policy)
 
